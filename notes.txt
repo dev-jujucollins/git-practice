@@ -1,2 +1,3 @@
 My Git practice
 I'm relearning how to properly use Git.
+Goal: use Git with confidence.
