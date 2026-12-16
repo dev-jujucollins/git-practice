@@ -1,1 +1,2 @@
 My Git practice
+I'm relearning how to properly use Git.
